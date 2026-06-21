@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Izabela & Hentony | Casamento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #2C4A3E;       /* Verde Eucalipto Escuro */
+            --primary-light: #527566; /* Verde Eucalipto Suave */
+            --accent: #C5A059;        /* Dourado Champagne */
+            --bg-warm: #FAF8F5;       /* Off-white Quente */
+            --bg-white: #FFFFFF;
+            --text-dark: #2E2E2E;
+            --text-muted: #666666;
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Configurações Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-warm);
+            color: var(--text-dark);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .brand {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 2px;
+        }
+
+        p.serif {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(250, 248, 245, 0.95);
+            backdrop-filter: blur(5px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 25px;
+        }
+
+        .brand {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent);
+            transition: var(--transition);
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--bg-white);
+            padding: 20px;
+            background: linear-gradient(rgba(44, 74, 62, 0.55), rgba(44, 74, 62, 0.35)), 
+                        url('https://i.pinimg.com/736x/84/dd/2b/84dd2b92163ef619f8db6ee04e6322ad.jpg') no-repeat center center/cover;
+            background-attachment: fixed;
+            background-position: center 30%;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(44, 74, 62, 0.2);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 1.8s ease;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 5rem);
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.4);
+            font-weight: 400;
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2.5vw, 1.8rem);
+            text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.4);
+            margin-bottom: 30px;
+        }
+
+        /* Divisores Decorativos */
+        .leaf-divider {
+            color: var(--accent);
+            font-size: 1.5rem;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .leaf-divider::before, .leaf-divider::after {
+            content: '';
+            width: 50px;
+            height: 1px;
+            background-color: var(--accent);
+        }
+
+        /* Seções */
+        section {
+            padding: 100px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .section-subtitle {
+            color: var(--accent);
+            margin-bottom: 50px;
+            font-size: 1.1rem;
+        }
+
+        .countdown-section {
+            background-color: var(--bg-white);
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+            padding: 60px 40px;
+            margin-top: -60px;
+            position: relative;
+            z-index: 10;
+            max-width: 900px;
+        }
+
+        .countdown-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .countdown-box {
+            background: var(--bg-warm);
+            padding: 20px 30px;
+            border-radius: 15px;
+            min-width: 120px;
+            border: 1px solid rgba(197, 160, 89, 0.2);
+            transition: var(--transition);
+        }
+
+        .countdown-box span {
+            display: block;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary);
+            font-family: 'Cinzel', serif;
+            line-height: 1.2;
+        }
+
+        .countdown-box label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        /* Nova História */
+        .history-content {
+            background-color: var(--bg-white);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.02);
+            border-left: 5px solid var(--primary);
+            text-align: left;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Detalhes do Evento */
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .event-card {
+            background-color: var(--bg-white);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+            border: 1px solid rgba(197, 160, 89, 0.1);
+            transition: var(--transition);
+        }
+
+        .event-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(44, 74, 62, 0.08);
+            border-color: var(--primary-light);
+        }
+
+        .event-card i {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 25px;
+        }
+
+        .event-card h3 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .rsvp-section {
+            background-color: var(--primary);
+            color: var(--bg-white);
+            border-radius: 30px;
+            padding: 80px 40px;
+            max-width: 850px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .rsvp-section .section-title {
+            color: var(--bg-white);
+        }
+
+        .rsvp-form {
+            max-width: 550px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            text-align: left;
+            position: relative;
+            z-index: 5;
+        }
+
+        .rsvp-success {
+            display: none;
+            text-align: center;
+            animation: scaleIn 0.6s ease;
+        }
+
+        .rsvp-success i {
+            font-size: 4rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .rsvp-success h3 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--bg-warm);
+        }
+
+        .form-group input, .form-group select {
+            padding: 14px 20px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background-color: rgba(255, 255, 255, 0.08);
+            color: var(--bg-white);
+            font-size: 1rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            border-color: var(--accent);
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .form-group select option {
+            background-color: var(--primary);
+            color: var(--bg-white);
+        }
+
+        .presentes-wrapper {
+            background-color: var(--bg-warm);
+            padding: 100px 0;
+            width: 100%;
+        }
+
+        .presentes-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+        .gifts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .gift-card {
+            background-color: var(--bg-white);
+            border: 1px solid rgba(44, 74, 62, 0.1);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.02);
+            cursor: pointer;
+            position: relative;
+        }
+
+        .gift-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--accent);
+            box-shadow: 0 15px 40px rgba(44, 74, 62, 0.06);
+        }
+
+        .gift-icon-container {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: var(--bg-warm);
+            border: 1px solid rgba(197, 160, 89, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 1.6rem;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .gift-card:hover .gift-icon-container {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: var(--bg-warm);
+            border-color: var(--primary);
+        }
+
+        .gift-card h4 {
+            font-size: 1.15rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        .gift-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 25px;
+            line-height: 1.6;
+            min-height: 50px;
+        }
+
+        .gift-card-footer {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            border-top: 1px solid rgba(44, 74, 62, 0.06);
+            padding-top: 20px;
+            margin-top: auto;
+        }
+
+        .gift-val {
+            font-family: 'Cinzel', serif;
+            font-size: 1.15rem;
+            color: var(--accent);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .gift-action-btn {
+            background-color: var(--primary);
+            color: var(--bg-white);
+            border: none;
+            padding: 10px 24px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .gift-card:hover .gift-action-btn {
+            background-color: var(--accent);
+            color: var(--primary);
+        }
+
+        /* Chave Pix Geral de Apoio Alternativo */
+        .pix-area {
+            background-color: var(--bg-white);
+            padding: 35px;
+            border-radius: 20px;
+            margin-top: 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            border: 1px dashed var(--accent);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.01);
+        }
+
+        .pix-key {
+            font-family: monospace;
+            font-size: 1.1rem;
+            color: var(--primary);
+            font-weight: 700;
+            word-break: break-all;
+            background: rgba(44, 74, 62, 0.05);
+            padding: 12px 20px;
+            border-radius: 10px;
+            user-select: all;
+        }
+
+        /* Botões */
+        .btn {
+            background-color: var(--accent);
+            color: var(--primary);
+            border: none;
+            padding: 16px 35px;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: var(--bg-white);
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        /* Toast de Feedback */
+        .toast {
+            visibility: hidden;
+            min-width: 280px;
+            background-color: var(--primary);
+            color: #fff;
+            text-align: center;
+            border-radius: 30px;
+            padding: 16px;
+            position: fixed;
+            z-index: 3000;
+            left: 50%;
+            bottom: 30px;
+            transform: translateX(-50%);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            border: 1px solid var(--accent);
+        }
+
+        .toast.show {
+            visibility: visible;
+            animation: fadeinout 2.5s ease-in-out;
+        }
+
+        .payment-modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(8px);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .payment-content {
+            background-color: var(--bg-warm);
+            border-radius: 20px;
+            max-width: 500px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 40px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            border: 1px solid var(--accent);
+            position: relative;
+            text-align: center;
+        }
+
+        .close-payment {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .close-payment:hover {
+            color: var(--accent);
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--primary);
+            color: rgba(255, 255, 255, 0.8);
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 100px;
+            border-top: 3px solid var(--accent);
+            position: relative;
+        }
+
+        footer .couple-names {
+            font-size: 1.6rem;
+            color: var(--bg-white);
+            margin-bottom: 10px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes fadeinout {
+            0%, 100% { opacity: 0; bottom: 10px; }
+            15%, 85% { opacity: 1; bottom: 30px; }
+        }
+
+        @media (max-width: 768px) {
+            nav { display: none; }
+            .countdown-box { min-width: 90px; padding: 15px 20px; }
+            .countdown-box span { font-size: 2.2rem; }
+            section { padding: 70px 15px; }
+            .rsvp-section { padding: 50px 20px; border-radius: 15px; }
+            .presentes-wrapper { padding: 60px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#inicio" class="brand">I & H</a>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#historia">A Nova Jornada</a></li>
+                    <li><a href="#evento">O Evento</a></li>
+                    <li><a href="#rsvp">RSVP</a></li>
+                    <li><a href="#presentes">Presentes</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio" style="padding: 0; max-width: 100%;">
+        <div class="hero-content">
+            <p class="serif">Convidamos você para celebrar o amor de</p>
+            <h1>Izabela & Hentony</h1>
+            <div class="leaf-divider">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+            <p class="serif">05 de Setembro de 2026</p>
+        </div>
+    </section>
+
+    <section style="padding-top: 0; padding-bottom: 50px;">
+        <div class="countdown-section">
+            <div class="leaf-divider">
+                <i class="fa-solid fa-calendar-days"></i>
+            </div>
+            <h2 style="font-family:'Cinzel'; font-size: 1.5rem; color: var(--primary); margin-bottom: 25px; text-transform: uppercase;">A contagem regressiva começou</h2>
+            <div class="countdown-container">
+                <div class="countdown-box">
+                    <span id="dias">00</span>
+                    <label>Dias</label>
+                </div>
+                <div class="countdown-box">
+                    <span id="horas">00</span>
+                    <label>Horas</label>
+                </div>
+                <div class="countdown-box">
+                    <span id="minutos">00</span>
+                    <label>Minutos</label>
+                </div>
+                <div class="countdown-box">
+                    <span id="segundos">00</span>
+                    <label>Segundos</label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="historia">
+        <h2 class="section-title">A História que Estamos Construindo</h2>
+        <p class="section-subtitle">Os primeiros passos da nossa nova jornada juntos</p>
+        
+        <div class="history-content">
+            <p class="serif" style="font-size: 1.2rem; color: var(--primary); margin-bottom: 15px;">"O casamento não é o destino final, mas o início da nossa maior aventura..."</p>
+            <p>Mais do que celebrar o caminho que nos trouxe até aqui, este momento é sobre o nosso amanhã. Estamos prontos para construir uma nova história, dia após dia, repleta de cumplicidade, risadas na cozinha, novos planos, evolução e muito amor no nosso lar. Sejam bem-vindos ao primeiro capítulo do resto das nossas vidas!</p>
+        </div>
+    </section>
+
+    <section id="evento" style="background-color: var(--bg-white); max-width: 100%; border-radius: 50px 50px 0 0;">
+        <div style="max-width: 1100px; margin: 0 auto; padding: 40px 20px;">
+            <h2 class="section-title">A Cerimônia</h2>
+            <p class="section-subtitle">Onde e Quando</p>
+            
+            <div class="cards-container">
+                <div class="event-card" style="display: flex; flex-direction: column; justify-content: space-between; align-items: center;">
+                    <div>
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <h3>Data e Horário</h3>
+                        <p class="serif" style="font-size: 1.1rem; color: var(--accent); margin-bottom: 10px;">Sábado</p>
+                        <p style="font-weight: 600; font-size: 1.1rem; color: var(--text-dark);">05 de Setembro de 2026</p>
+                        <p style="margin-bottom: 20px;">Às 10:00 da manhã</p>
+                    </div>
+                    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Casamento+de+Izabela+%26+Hentony&dates=20260905T130000Z/20260905T170000Z&details=Celebração+do+casamento+de+Izabela+e+Hentony!+Esperamos+você.&location=Paróquia+Nossa+Senhora+Aparecida+-+Av.+Maria+de+Jesus+Bello,+801+-+Jardim+Lidia+Maria,+Embu-Guaçu+-+SP" target="_blank" class="btn" style="padding: 10px 20px; font-size: 0.8rem; margin: 0; box-shadow: none;">
+                        <i class="fa-solid fa-calendar-plus"></i> Adicionar à Agenda
+                    </a>
+                </div>
+
+                <div class="event-card" style="display: flex; flex-direction: column; justify-content: space-between; align-items: center;">
+                    <div>
+                        <i class="fa-solid fa-church"></i>
+                        <h3>A Paróquia</h3>
+                        <p class="serif" style="font-size: 1.1rem; color: var(--accent); margin-bottom: 10px;">Celebração Religiosa</p>
+                        <p style="font-weight: 600; font-size: 1.1rem; color: var(--text-dark);">Paróquia Nossa Senhora Aparecida</p>
+                        <p style="margin-bottom: 20px;">Av. Maria de Jesus Bello, 801 - Jardim Lidia Maria<br>Embu-Guaçu - SP</p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Paróquia+Nossa+Senhora+Aparecida+Av+Maria+de+Jesus+Bello+801+Embu+Guaçu" target="_blank" class="btn" style="padding: 10px 20px; font-size: 0.8rem; margin: 0; box-shadow: none;">
+                        <i class="fa-solid fa-location-dot"></i> Como Chegar (Maps)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rsvp" style="padding-bottom: 50px;">
+        <div class="rsvp-section">
+            <div id="rsvp-form-container">
+                <h2 class="section-title">Confirmação de Presença</h2>
+                <p class="section-subtitle">Por favor, confirme sua presença até o dia 05/08/2026</p>
+                
+                <form class="rsvp-form" id="wedding-rsvp" action="https://formspree.io/f/mgojwkaw" method="POST" onsubmit="handleRSVPSubmission(event)">
+                    <div class="form-group">
+                        <label for="guest-name">Nome Completo</label>
+                        <input type="text" id="guest-name" name="Nome do Convidado" placeholder="Digite seu nome completo" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="attendance">Você comparecerá?</label>
+                        <select id="attendance" name="Confirmou Presença?" required>
+                            <option value="" disabled selected>Selecione uma opção</option>
+                            <option value="Sim, estarei presente com certeza!">Sim, estarei presente com certeza!</option>
+                            <option value="Infelizmente não poderei comparecer">Infelizmente não poderei comparecer</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="companions">Quantidade de Acompanhantes</label>
+                        <select id="companions" name="Quantidade Acompanhantes">
+                            <option value="0">Apenas eu</option>
+                            <option value="1">1 Acompanhante</option>
+                            <option value="2">2 Acompanhantes</option>
+                            <option value="3">3 Acompanhantes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="companion-names-group" style="display: none;">
+                        <label for="companion-names">Nome do(s) Acompanhante(s)</label>
+                        <input type="text" id="companion-names" name="Nomes dos Acompanhantes" placeholder="Ex: Nome Completo, Outro Nome...">
+                    </div>
+
+                    <button type="submit" id="submit-btn" class="btn">Confirmar Presença</button>
+                </form>
+            </div>
+
+            <div class="rsvp-success" id="rsvp-success-message">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Sua resposta foi registrada!</h3>
+                <p class="serif">Muito obrigado por compartilhar esse momento conosco. Nos vemos no dia 5 de Setembro!</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="presentes-wrapper" id="presentes">
+        <div class="presentes-container">
+            <div style="text-align: center; margin-bottom: 25px;">
+                <i class="fa-solid fa-gift" style="font-size: 3rem; color: var(--accent); margin-bottom: 15px;"></i>
+                <h2 class="section-title">Lista de Presentes</h2>
+                <p class="section-subtitle">Mimos de carinho para nossa nova jornada</p>
+                <p style="max-width: 650px; margin: -30px auto 40px auto; color: var(--text-muted); font-size: 0.95rem;">
+                    Como nossa casa já está completamente montada, criamos uma lista com pequenas cotas de carinho e momentos bem-humorados. Escolha o gesto que mais combina com você para apoiar nosso futuro!
+                </p>
+            </div>
+
+            <div class="gifts-grid">
+                
+                <div class="gift-card" onclick="openPaymentModal('cota2', 'Renovação de Meias Sumidas', 'Fundo de busca para recuperar as meias devoradas misteriosamente pela máquina de lavar.', 30, '<i class=\'fa-solid fa-socks\'></i>')">
+                    <div class="gift-icon-container">
+                        <i class="fa-solid fa-socks"></i>
+                    </div>
+                    <h4>Renovação de Meias Sumidas</h4>
+                    <p>Fundo de busca para recuperar as meias devoradas pela máquina de lavar.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val">R$ 30</span>
+                        <button class="gift-action-btn">
+                            <i class="fa-solid fa-heart"></i> Presentear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" onclick="openPaymentModal('cota3', 'Batata de Air Fryer', 'Contribuição para o estoque infinito de batata congelada na nossa cozinha.', 45, '<i class=\'fa-solid fa-bowl-food\'></i>')">
+                    <div class="gift-icon-container">
+                        <i class="fa-solid fa-bowl-food"></i>
+                    </div>
+                    <h4>Batata de Air Fryer</h4>
+                    <p>Contribuição para o estoque infinito de batata congelada na nossa cozinha.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val">R$ 45</span>
+                        <button class="gift-action-btn">
+                            <i class="fa-solid fa-heart"></i> Presentear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" onclick="openPaymentModal('cota1', 'O Cobertor da Razão', 'Para a Izabela estar sempre coberta de razão em qualquer assunto do cotidiano.', 50, '<i class=\'fa-solid fa-bed\'></i>')">
+                    <div class="gift-icon-container">
+                        <i class="fa-solid fa-bed"></i>
+                    </div>
+                    <h4>O Cobertor da Razão</h4>
+                    <p>Para a Izabela estar sempre coberta de razão em qualquer assunto do cotidiano.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val">R$ 50</span>
+                        <button class="gift-action-btn">
+                            <i class="fa-solid fa-heart"></i> Presentear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" onclick="openPaymentModal('cota7', 'Cerveja com o Sogro', 'Para o noivo pagar uma gelada para o sogro e garantir aquela resenha de respeito.', 60, '<i class=\'fa-solid fa-beer-mug-empty\'></i>')">
+                    <div class="gift-icon-container">
+                        <i class="fa-solid fa-beer-mug-empty"></i>
+                    </div>
+                    <h4>Cerveja com o Sogro</h4>
+                    <p>Para o noivo pagar uma gelada para o sogro e garantir aquela resenha de respeito.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val">R$ 60</span>
+                        <button class="gift-action-btn">
+                            <i class="fa-solid fa-heart"></i> Presentear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" onclick="openPaymentModal('cota5', 'Taxa Novas Baquetas', 'Para o Hentony canalizar os estresses diários na bateria eletrônica de casa.', 70, '<i class=\'fa-solid fa-drum\'></i>')">
+                    <div class="gift-icon-container">
+                        <i class="fa-solid fa-drum"></i>
+                    </div>
+                    <h4>Taxa Novas Baquetas</h4>
+                    <p>Para o Hentony canalizar os estresses diários na bateria eletrônica de casa.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val">R$ 70</span>
+                        <button class="gift-action-btn">
+                            <i class="fa-solid fa-heart"></i> Presentear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" onclick="openPaymentModal('cota6', 'Churrasco de Domingo', 'Cota carvão e carne de primeira para inaugurar a churrasqueira do novo lar.', 80, '<i class=\'fa-solid fa-fire\'></i>')">
+                    <div class="gift-icon-container">
+                        <i class="fa-solid fa-fire"></i>
+                    </div>
+                    <h4>Churrasco de Domingo</h4>
+                    <p>Cota carvão e carne de primeira para inaugurar a churrasqueira do novo lar.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val">R$ 80</span>
+                        <button class="gift-action-btn">
+                            <i class="fa-solid fa-heart"></i> Presentear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" onclick="openPaymentModal('cota4', 'Bola de Cristal de Casal', 'Para o Hentony desvendar logo no primeiro palpite qual o exato motivo do silêncio da noiva.', 100, '<i class=\'fa-solid fa-wand-magic-sparkles\'></i>')">
+                    <div class="gift-icon-container">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h4>Bola de Cristal de Casal</h4>
+                    <p>Para o Hentony desvendar de primeira qual o motivo exato do silêncio da noiva.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val">R$ 100</span>
+                        <button class="gift-action-btn">
+                            <i class="fa-solid fa-heart"></i> Presentear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" onclick="openPaymentModal('cota8', 'Fundo de Emergência contra o Tédio', 'Para quando bater o desespero de estarmos horas olhando um para o outro sem assunto e decidirmos gastar.', 200, '<i class=\'fa-solid fa-face-rolling-eyes\'></i>')">
+                    <div class="gift-icon-container">
+                        <i class="fa-solid fa-face-rolling-eyes"></i>
+                    </div>
+                    <h4>Fundo contra o Tédio</h4>
+                    <p>Para quando bater o desespero de estarmos horas olhando um para o outro sem assunto e decidirmos gastar.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val">R$ 200</span>
+                        <button class="gift-action-btn">
+                            <i class="fa-solid fa-heart"></i> Presentear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" onclick="openPaymentModal('cota9', 'Adiantar a Vinda do Bebê', 'Taxa exclusiva para dar um gás e acelerar o início do enxoval do herdeiro ou herdeira da casa.', 350, '<i class=\'fa-solid fa-baby-carriage\'></i>')">
+                    <div class="gift-icon-container">
+                        <i class="fa-solid fa-baby-carriage"></i>
+                    </div>
+                    <h4>Adiantar a Vinda do Bebê</h4>
+                    <p>Taxa para dar um gás e acelerar o início do enxoval do herdeiro(a) da casa.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val">R$ 350</span>
+                        <button class="gift-action-btn">
+                            <i class="fa-solid fa-heart"></i> Presentear
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" style="border-color: var(--accent);" onclick="openPaymentModal('cota10', 'Caso se Sinta Tocado no Coração', 'Cota máster reservada de forma carinhosa para o convidado que quer ver os noivos chorarem de gratidão.', 1000, '<i class=\'fa-solid fa-heart\'></i>')">
+                    <div class="gift-icon-container" style="background-color: #fdfaf2; border-color: var(--accent); color: var(--accent);">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h4 style="font-weight: 700; color: var(--primary);">Tocado no Coração</h4>
+                    <p>Cota máster reservada para o convidado que deseja nos ver chorar de gratidão.</p>
+                    <div class="gift-card-footer">
+                        <span class="gift-val" style="color: var(--accent);">R$ 1.000</span>
+                        <button class="gift-action-btn" style="background-color: var(--accent); color: var(--primary);">
+                            <i class="fa-solid fa-heart"></i> Presentear com Amor
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="pix-area">
+                <p style="font-size: 0.85rem; font-weight: 600; text-transform: uppercase; color: var(--text-muted); text-align: center;">
+                    Ou se preferir fazer uma contribuição livre, use uma de nossas chaves PIX:
+                </p>
+                
+                <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; width: 100%; margin-top: 5px;">
+                    <div style="display: flex; flex-direction: column; align-items: center; gap: 5px; flex: 1; min-width: 240px;">
+                        <span style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted);">PIX Izabela (E-mail):</span>
+                        <div class="pix-key" id="pix-izabela">izabela.ganzer0302@gmail.com</div>
+                        <button class="btn" onclick="copySpecificPix('pix-izabela', 'Chave PIX da Izabela copied!')" style="padding: 8px 15px; font-size: 0.75rem; margin: 0; box-shadow: none;">
+                            <i class="fa-regular fa-copy"></i> Copiar PIX Izabela
+                        </button>
+                    </div>
+
+                    <div style="display: flex; flex-direction: column; align-items: center; gap: 5px; flex: 1; min-width: 240px;">
+                        <span style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted);">PIX Hentony (E-mail):</span>
+                        <div class="pix-key" id="pix-hentony">hentony4@gmail.com</div>
+                        <button class="btn" onclick="copySpecificPix('pix-hentony', 'Chave PIX do Hentony copied!')" style="padding: 8px 15px; font-size: 0.75rem; margin: 0; box-shadow: none;">
+                            <i class="fa-regular fa-copy"></i> Copiar PIX Hentony
+                        </button>
+                    </div>
+                </div>
+                
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 10px;">Favorecidos: Izabela / Hentony</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="payment-modal" id="payment-modal">
+        <div class="payment-content">
+            <span class="close-payment" onclick="togglePaymentModal(false)">×</span>
+            <div id="payment-icon" class="gift-icon-container" style="width: 80px; height: 80px; margin: 0 auto 15px auto; font-size: 2rem; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: var(--bg-warm); border-color: var(--primary);">
+                <i class="fa-solid fa-bed"></i>
+            </div>
+            <h2 id="payment-title" style="color: var(--primary); font-family: 'Cinzel'; margin-bottom: 5px;">Título da Cota</h2>
+            <p id="payment-desc" style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px;">Descrição divertida da cota.</p>
+            
+            <div id="payment-price-tag" style="font-size: 2rem; font-weight: bold; color: var(--accent); font-family: 'Cinzel'; margin-bottom: 30px;">
+                Valor: R$ 00
+            </div>
+
+            <p class="text-sm font-semibold text-gray-600 mb-6" style="margin-bottom: 25px; font-size: 0.9rem; line-height: 1.4;">Seu presente será processado de forma segura via InfinitePay (suporta Cartão e Pix):</p>
+            
+            <button class="btn" id="pay-now-btn" onclick="handleCheckoutRedirect()" style="font-size: 1.1rem; padding: 18px 45px; width: 100%; max-width: 350px;">
+                <i class="fa-solid fa-lock"></i> Fazer Contribuição Segura
+            </button>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-check"></i> Chave PIX copiada com sucesso!
+    </div>
+
+    <footer>
+        <p class="brand couple-names">Izabela & Hentony</p>
+        <p class="serif" style="margin-bottom: 15px;">"Tudo sofre, tudo crê, tudo espera, tudo suporta."</p>
+        <p>Casamento • 05 de Setembro de 2026</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const companionsSelect = document.getElementById("companions");
+            const namesGroup = document.getElementById("companion-names-group");
+            const namesInput = document.getElementById("companion-names");
+
+            if (companionsSelect && namesGroup && namesInput) {
+                companionsSelect.addEventListener("change", function() {
+                    const value = parseInt(this.value, 10);
+                    if (value > 0) {
+                        namesGroup.style.display = "flex";
+                        namesInput.required = true;
+                    } else {
+                        namesGroup.style.display = "none";
+                        namesInput.required = false;
+                        namesInput.value = "";
+                    }
+                });
+            }
+        });
+
+        const weddingDate = new Date("September 5, 2026 10:00:00").getTime();
+
+        const countdownInterval = setInterval(function() {
+            const now = new Date().getTime();
+            const timeDifference = weddingDate - now;
+
+            const dias = Math.floor(timeDifference / (1000 * 60 * 60 * 24));
+            const horas = Math.floor((timeDifference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutos = Math.floor((timeDifference % (1000 * 60 * 60)) / (1000 * 60));
+            const segundos = Math.floor((timeDifference % (1000 * 60)) / 1000);
+
+            const diasEl = document.getElementById("dias");
+            const horasEl = document.getElementById("horas");
+            const minutosEl = document.getElementById("minutos");
+            const segundosEl = document.getElementById("segundos");
+
+            if (diasEl) diasEl.innerText = dias < 10 ? "0" + dias : dias;
+            if (horasEl) horasEl.innerText = horas < 10 ? "0" + horas : horas;
+            if (minutosEl) minutosEl.innerText = minutos < 10 ? "0" + minutos : minutos;
+            if (segundosEl) segundosEl.innerText = segundos < 10 ? "0" + segundos : segundos;
+
+            if (timeDifference < 0) {
+                clearInterval(countdownInterval);
+                const countdownContainer = document.querySelector(".countdown-container");
+                if (countdownContainer) {
+                    countdownContainer.innerHTML = "<h3 style='font-family:Cinzel; color:var(--accent); font-size:2rem;'>É HOJE! 🎉</h3>";
+                }
+            }
+        }, 1000);
+
+        window.handleRSVPSubmission = async function(event) {
+            event.preventDefault();
+            const form = document.getElementById("wedding-rsvp");
+            const submitBtn = document.getElementById("submit-btn");
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Registrando...";
+
+            const data = new FormData(form);
+            
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: data,
+                    headers: { 'Accept': 'application/json' }
+                });
+                
+                if (response.ok) {
+                    document.getElementById("rsvp-form-container").style.display = "none";
+                    document.getElementById("rsvp-success-message").style.display = "block";
+                } else {
+                    alert("Ocorreu um erro ao enviar. Tente novamente.");
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = "Confirmar Presença";
+                }
+            } catch (error) {
+                alert("Ocorreu um erro de conexão.");
+                submitBtn.disabled = false;
+                submitBtn.innerText = "Confirmar Presença";
+            }
+        };
+
+        const linksPresentes = {
+            cota1: "https://invoice.infinitepay.io/hentony-dos/uWdPj8MGvI", // R$ 50 - Cobertor da Razão
+            cota2: "https://invoice.infinitepay.io/hentony-dos/9DWR0ayBvu", // R$ 30 - Renovação de Meias
+            cota3: "https://invoice.infinitepay.io/hentony-dos/GqQZrQKGYz", // R$ 45 - Batata Airfryer
+            cota4: "https://invoice.infinitepay.io/hentony-dos/hLQLTH40cp", // R$ 100 - Bola de Cristal
+            cota5: "https://invoice.infinitepay.io/hentony-dos/F7hF3z43kK", // R$ 70 - Novas Baquetas
+            cota6: "https://invoice.infinitepay.io/hentony-dos/MebZ9lSs5y", // R$ 80 - Churrasco
+            cota7: "https://link.infinitepay.io/hentony-dos/VC1DLTUtSQ-pQ9jkQXhu1-60,00", // R$ 60 - Cerveja Sogro
+            cota8: "https://invoice.infinitepay.io/hentony-dos/ADLYxTxyJr", // R$ 200 - Fundo Tédio
+            cota9: "https://invoice.infinitepay.io/hentony-dos/hoCe4x0YGG", // R$ 350 - Vinda do Bebê
+            cota10: "https://invoice.infinitepay.io/hentony-dos/rlGFaphcgu" // R$ 1000 - Tocado no Coração
+        };
+
+        let activeCotaId = null;
+
+        function openPaymentModal(cotaId, title, desc, price, iconHtml) {
+            activeCotaId = cotaId;
+
+            document.getElementById("payment-icon").innerHTML = iconHtml;
+            document.getElementById("payment-title").innerText = title;
+            document.getElementById("payment-desc").innerText = desc;
+            document.getElementById("payment-price-tag").innerText = "Valor: R$ " + price;
+
+            togglePaymentModal(true);
+        }
+
+        function togglePaymentModal(show) {
+            const modal = document.getElementById("payment-modal");
+            modal.style.display = show ? "flex" : "none";
+        }
+
+        function handleCheckoutRedirect() {
+            showCustomToast("Redirecionando para checkout seguro...");
+            
+            setTimeout(() => {
+                const targetLink = linksPresentes[activeCotaId] || "https://invoice.infinitepay.io/hentony-dos/";
+                window.open(targetLink, "_blank");
+                togglePaymentModal(false);
+            }, 800);
+        }
+
+        window.copySpecificPix = function(elementId, successMessage) {
+            const pixValue = document.getElementById(elementId).innerText;
+            executeCopyAction(pixValue, successMessage);
+        }
+
+        function executeCopyAction(textToCopy, successMessage) {
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                showCustomToast(successMessage);
+            }).catch(err => {
+                const tempTextArea = document.createElement("textarea");
+                tempTextArea.value = textToCopy;
+                document.body.appendChild(tempTextArea);
+                tempTextArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempTextArea);
+                showCustomToast(successMessage);
+            });
+        }
+
+        function showCustomToast(message) {
+            const toast = document.getElementById("toast");
+            toast.innerHTML = `<i class="fa-solid fa-circle-check"></i> ${message}`;
+            toast.className = "toast show";
+            setTimeout(function(){ 
+                toast.className = toast.className.replace("show", ""); 
+            }, 2800);
+        }
+    </script>
+</body>
+</html>
